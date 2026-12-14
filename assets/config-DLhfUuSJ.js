@@ -1,0 +1,1 @@
+import{A as i,S as l,d as o,y as r}from"./childCommunication-7RHlle-h.js";i().then(()=>{l(e=>{const t=new URL("index.html",window.location.href).href;r({entityId:"speaking-ball",suggestedDisplayName:"Speaking Ball",contentUrl:t,websiteUrl:t}).then(()=>e.notifySuccess()).catch(n=>e.notifyFailure(String(n)))}),o(!0)});

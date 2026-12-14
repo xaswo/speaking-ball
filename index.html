@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Speaking Ball</title>
+  <script type="module" crossorigin src="./assets/main-DS6JqBl8.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/childCommunication-7RHlle-h.js">
+  <link rel="stylesheet" crossorigin href="./assets/childCommunication-D7U-hRtQ.css">
+</head>
+<body>
+  <main id="app">
+    <header>
+      <h1>🏐 Speaking Ball</h1>
+      <p id="status" class="muted">Connecting to the meeting…</p>
+    </header>
+
+    <section id="ball-card" class="card hidden">
+      <div id="ball" class="ball">🏐</div>
+      <p class="label">Has the ball</p>
+      <h2 id="holder">—</h2>
+      <p id="hint" class="muted"></p>
+      <div class="actions">
+        <button id="btn-done" class="primary hidden">✅ I'm finished – pass the ball</button>
+        <button id="btn-skip" class="secondary hidden">⏭ Skip this person</button>
+      </div>
+    </section>
+
+    <section id="idle-card" class="card">
+      <p id="idle-text">Start a round and the ball goes to a random participant. When they're done, they pass it on – until everyone has spoken.</p>
+      <div class="actions">
+        <button id="btn-start" class="primary" disabled>▶ Start round</button>
+        <button id="btn-stage" class="secondary hidden">📺 Share to meeting stage</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Participants <span id="count" class="muted"></span></h3>
+      <ul id="people"></ul>
+      <p class="muted small">Only people who have the Speaking Ball open (side panel or stage) are included.</p>
+    </section>
+
+    <footer>
+      <button id="btn-reset" class="link hidden">Reset round</button>
+    </footer>
+  </main>
+</body>
+</html>
